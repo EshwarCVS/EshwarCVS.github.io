@@ -36,7 +36,7 @@
       "company": "Walmart Global Tech",
       "period": "May 2025 - Present",
       "employment_type": "Full-time",
-      "location": "Bentonville, Arkansas, United States \u00b7 On-site",
+      "location": "Sunnyvale, California, United States \u00b7 On-site",
       "description": "Designing large-scale data pipelines and platform APIs for brand safety, social trends, and content lifecycle at Walmart Global Tech.",
       "highlights": [
         "Data Pipeline Engineering & CDC: Designed and maintained large-scale data pipelines using Scala, Apache Spark, and Kafka; implemented a change data capture (CDC) framework for real-time detection and propagation of data mutations across distributed systems \u2014 contributing to a potential research publication",
